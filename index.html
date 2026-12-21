@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Barotrauma — Web-проект</title>
+
+    <!-- Шрифт Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Стили Slick-слайдера -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ШАПКА С ФОНОВЫМ ВИДЕО -->
+    <header class="hero">
+        <video class="hero-video" autoplay muted loop playsinline poster="img/hero-poster.jpg">
+            <source src="video.mp4" type="video/mp4" />
+            Ваш браузер не поддерживает видео.
+        </video>
+        <div class="hero-overlay"></div>
+
+        <div class="container header-inner">
+            <a href="#" class="logo">
+                <img src="img/logo.jpg" alt="Barotrauma" />
+            </a>
+
+            <button type="button" class="burger" id="burgerBtn" aria-label="Меню" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="nav" id="mainNav">
+                <ul class="nav-list">
+                    <li><a href="#about">О проекте</a></li>
+                    <li class="has-dropdown">
+                        <a href="#services" class="dropdown-toggle">О Barotrauma <span class="caret">▾</span></a>
+                        <ul class="dropdown">
+                            <li><a href="#services">О игре</a></li>
+                            <li><a href="#services">Комьюнити</a></li>
+                            <li><a href="#services">Разработка</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#gallery">Галерея</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="hero-content">
+            <div class="container">
+                <h1>Разработка пользовательского Web-интерфейса</h1>
+                <p>Адаптивный сайт с видео-шапкой, меню, слайдером и формой обратной связи</p>
+                <a href="#contact" class="btn-primary">Оставить заявку</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section">
+            <div class="container">
+                <h2>О проекте</h2>
+                <p>Цель данного проекта — рассказать об игре Barotrauma: её атмосфере, подводном мире и кооперативном геймплее. Сайт выполнен в рамках дисциплины «Разработка пользовательского Web-интерфейса» и демонстрирует адаптивную (mobile-first) вёрстку, видео-фон в шапке, выпадающее меню, слайдер-галерею и форму обратной связи без перезагрузки страницы.</p>
+            </div>
+        </section>
+
+        <section id="services" class="section section-alt">
+            <div class="container">
+                <h2>О Barotrauma</h2>
+                <div class="cards">
+                    <article class="card">
+                        <img src="img/card1.jpg" alt="О игре Barotrauma" />
+                        <h3>О игре</h3>
+                        <p>Barotrauma — многопользовательский космический 2D-симулятор подлодки с элементами survival horror и RPG. Управляйте подлодкой, выполняйте миссии, сражайтесь с монстрами, устраняйте протечки и будьте очень внимательны: опасность в игре подкрадывается незаметно!</p>
+                    </article>
+                    <article class="card">
+                        <img src="img/card2.jpg" alt="Комьюнити Barotrauma" />
+                        <h3>Комьюнити</h3>
+                        <p>Вокруг Barotrauma сложилось активное сообщество: мододелы, стримеры и игроки создают собственные кампании, подводные лодки и сценарии, поддерживая игру годами.</p>
+                    </article>
+                    <article class="card">
+                        <img src="img/card3.jpg" alt="Разработка Barotrauma" />
+                        <h3>Разработка</h3>
+                        <p>Ведущий разработчик Йонас Рикконен назвал ролевую онлайн-игру Space Station 13 главным источником вдохновения для Barotrauma, а также отметил концепт «Давление» с 4chan. Разработка началась в 2014 году под названием Subsurface, с 2015 по 2018 год выходили бесплатные альфа-версии, в 2017 году исходный код был открыт для модов. В 2018-м Undertow Games объединилась с FakeFish Games, в 2019 году издателем стала Daedalic Entertainment. В ранний доступ игра вышла 5 июня 2019 года, а полноценный релиз состоялся 13 марта 2023 года.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="section">
+            <div class="container">
+                <h2>Галерея</h2>
+                <div class="slider">
+                    <div><img src="img/slide1.jpg" alt="Фото 1" /></div>
+                    <div><img src="img/slide2.jpg" alt="Фото 2" /></div>
+                    <div><img src="img/slide3.jpg" alt="Фото 3" /></div>
+                    <div><img src="img/slide4.jpg" alt="Фото 4" /></div>
+                    <div><img src="img/slide5.jpg" alt="Фото 5" /></div>
+                    <div><img src="img/slide6.jpg" alt="Фото 6" /></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section section-alt">
+            <div class="container">
+                <h2>Обратная связь</h2>
+                <form id="contactForm" class="contact-form" novalidate>
+                    <div class="form-row">
+                        <label for="name">Имя</label>
+                        <input id="name" name="name" type="text" required />
+                    </div>
+                    <div class="form-row">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" required />
+                    </div>
+                    <div class="form-row">
+                        <label for="phone">Телефон</label>
+                        <input id="phone" name="phone" type="tel" required />
+                    </div>
+                    <div class="form-row">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" rows="4" required></textarea>
+                    </div>
+                    <div class="form-row form-check">
+                        <input id="consent" type="checkbox" required />
+                        <label for="consent">Согласен с обработкой персональных данных</label>
+                    </div>
+                    <button type="submit" class="btn-primary">Отправить</button>
+                    <div id="formStatus" class="form-status"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Barotrauma Web-проект</p>
+        </div>
+    </footer>
+
+    <!-- jQuery и Slick -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
